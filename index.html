@@ -130,6 +130,539 @@
 /* DATA_START */
 const REPORT_DATA = [
   {
+    "date": "2026-12-14",
+    "summary": {
+      "hotIndustries": [
+        "AI基礎設施",
+        "AI安全治理",
+        "數位心理健康",
+        "LLMOps平台",
+        "DevSecOps資安"
+      ],
+      "decliningIndustries": [
+        "傳統QA測試",
+        "初階軟體工程",
+        "傳統技術文件"
+      ],
+      "aiHighImpactCount": 6
+    },
+    "hotJobs": [
+      {
+        "rank": 1,
+        "title": "AI Engineer / LLM Engineer",
+        "industry": "科技業",
+        "salaryRange": "TWD 150K-250K",
+        "keySkills": [
+          "RAG架構",
+          "LLMOps",
+          "Python",
+          "Multi-Agent"
+        ],
+        "aiImpact": "low",
+        "trend": "up"
+      },
+      {
+        "rank": 2,
+        "title": "AI安全治理工程師",
+        "industry": "監管科技",
+        "salaryRange": "TWD 120K-180K",
+        "keySkills": [
+          "AI Act合規",
+          "風險評估",
+          "倫理AI"
+        ],
+        "aiImpact": "low",
+        "trend": "up"
+      },
+      {
+        "rank": 3,
+        "title": "DevSecOps工程師",
+        "industry": "資安",
+        "salaryRange": "TWD 100K-160K",
+        "keySkills": [
+          "CI/CD安全",
+          "容器防護",
+          "零信任"
+        ],
+        "aiImpact": "low",
+        "trend": "up"
+      },
+      {
+        "rank": 4,
+        "title": "AI產品經理",
+        "industry": "科技業",
+        "salaryRange": "TWD 100K-150K",
+        "keySkills": [
+          "AI產品規劃",
+          "用戶研究",
+          "數據決策"
+        ],
+        "aiImpact": "low",
+        "trend": "up"
+      },
+      {
+        "rank": 5,
+        "title": "SRE / Platform Engineer",
+        "industry": "雲端服務",
+        "salaryRange": "TWD 110K-170K",
+        "keySkills": [
+          "可觀測性",
+          "Kubernetes",
+          "MLOps"
+        ],
+        "aiImpact": "low",
+        "trend": "up"
+      },
+      {
+        "rank": 6,
+        "title": "Prompt Engineer",
+        "industry": "AI應用",
+        "salaryRange": "TWD 80K-130K",
+        "keySkills": [
+          "提示設計",
+          "LLM評估",
+          "Fine-tuning"
+        ],
+        "aiImpact": "low",
+        "trend": "stable"
+      },
+      {
+        "rank": 7,
+        "title": "臨床AI安全審查員",
+        "industry": "數位醫療",
+        "salaryRange": "TWD 70K-120K",
+        "keySkills": [
+          "醫療倫理",
+          "AI評估",
+          "臨床知識"
+        ],
+        "aiImpact": "low",
+        "trend": "up"
+      },
+      {
+        "rank": 8,
+        "title": "數位心理健康設計師",
+        "industry": "心理健康科技",
+        "salaryRange": "TWD 65K-100K",
+        "keySkills": [
+          "UX設計",
+          "心理學",
+          "AI整合"
+        ],
+        "aiImpact": "low",
+        "trend": "up"
+      }
+    ],
+    "skillsAnalysis": [
+      {
+        "skill": "LLMOps",
+        "demand": 92,
+        "category": "tech"
+      },
+      {
+        "skill": "AI Agent開發",
+        "demand": 90,
+        "category": "tech"
+      },
+      {
+        "skill": "RAG架構",
+        "demand": 88,
+        "category": "tech"
+      },
+      {
+        "skill": "AI治理/合規",
+        "demand": 85,
+        "category": "domain"
+      },
+      {
+        "skill": "DevSecOps",
+        "demand": 82,
+        "category": "tech"
+      },
+      {
+        "skill": "Python",
+        "demand": 80,
+        "category": "tech"
+      },
+      {
+        "skill": "可觀測性監控",
+        "demand": 75,
+        "category": "tech"
+      },
+      {
+        "skill": "跨域整合力",
+        "demand": 72,
+        "category": "soft"
+      },
+      {
+        "skill": "AI產品思維",
+        "demand": 70,
+        "category": "soft"
+      },
+      {
+        "skill": "心理健康知識",
+        "demand": 65,
+        "category": "domain"
+      }
+    ],
+    "aiHighRisk": [
+      {
+        "job": "初階軟體工程師",
+        "reason": "Copilot等工具使初階開發需求季度下降40%（MIT/微軟研究），企業大量縮減junior招募，微軟已向6萬員工提出自願離職方案",
+        "suggestion": "轉型為AI系統整合、LLMOps或跨域AI PM，聚焦AI工具無法取代的業務理解力"
+      },
+      {
+        "job": "傳統QA測試工程師",
+        "reason": "WEF預測軟體測試職缺2032年下降16%，AI自動化已滲透測試生成與回歸驗證，重複性測試工作被高度壓縮",
+        "suggestion": "升級為AI測試策略師，專注探索性測試、AI系統偏見驗證與安全測試"
+      },
+      {
+        "job": "技術文件工程師",
+        "reason": "AI寫作工具極大衝擊技術文件領域，WEF預測網頁開發者職缺下降22%，文件類職位縮減更快",
+        "suggestion": "轉向AI知識管理與提示工程文件設計，成為組織AI使用知識的策展人"
+      }
+    ],
+    "aiOpportunity": [
+      {
+        "job": "AI安全治理工程師",
+        "reason": "EU AI Act於2026年8月開始執行，AI失控警訊引爆各國監管收緊，企業急需AI風險管理與合規專家，薪資溢價30-40%"
+      },
+      {
+        "job": "LLMOps工程師",
+        "reason": "Agentic AI從實驗走向生產環境，需要專業人才建置、監控與優化大型語言模型生產流程，需求年增143%"
+      },
+      {
+        "job": "AI Agent開發者",
+        "reason": "台灣AI Agent職缺Q1至Q3成長350%，企業Agentic AI部署加速，全球供需比達3.2:1"
+      },
+      {
+        "job": "數位心理健康設計師",
+        "reason": "AI行為治療市場2026年達18.5億美元，預計2031年翻倍至30.8億，同時具備心理學與AI設計能力者極度稀缺"
+      }
+    ],
+    "actionableAdvice": [
+      "立即建立AI工具使用組合：Copilot、Cursor、Claude等AI工具已成標配，MIT研究證實不用這些工具的初階工程師招募機會減少40%",
+      "考取AI治理相關認證：EU AI Act於2026年8月執行，AI失控警訊加速各國監管，相關職缺薪資溢價30-40%，是2026年最確定的職涯加分項",
+      "心理健康×科技是黃金交叉：AI行為治療市場2026年18.5億美元、2031年30.8億，同時具備心理學背景與數位工具能力者極度稀缺",
+      "從「執行工作」轉向「監督AI」：不要與AI競爭重複性任務，而要成為能設計、評估、管理AI系統品質的人",
+      "建立跨域能力組合：台灣市場最搶手的不是純工程師，而是能將AI應用於特定產業（製造、醫療、金融）的跨域整合人才，薪資溢價最高達69%"
+    ],
+    "newsHighlights": [
+      {
+        "title": "AI失控警訊引爆全球監管大收緊",
+        "summary": "商傳媒12/14週報：美歐各國政府強制審查與嚴密防衛將成產業常態，AI安全治理成為最確定的新興職業方向",
+        "impact": "AI治理、合規、安全職缺需求爆發，EU AI Act合規工程師薪資溢價30%以上"
+      },
+      {
+        "title": "Copilot使初階工程師招募季降40%，微軟6萬人自願離職",
+        "summary": "MIT/微軟研究院最新論文：AI Copilot工具使初階開發者招募減少40%；微軟同步向6萬名員工提出自願離職，12月31日截止",
+        "impact": "初階軟體工程師求職困難加劇，建議盡快往AI整合或特定領域深化"
+      },
+      {
+        "title": "WEF：2032年全球淨增890萬個工作，但QA和前端面臨壓縮",
+        "summary": "世界經濟論壇12/3報告：AI創造1900萬職缺、取代1800萬；網頁開發者職缺降22%、軟體測試人員降16%",
+        "impact": "整體就業淨增長但結構大洗牌，QA與初階開發者需主動轉型"
+      },
+      {
+        "title": "AI行為治療市場2026年達18.5億，2031年翻倍至30.8億",
+        "summary": "GlobeNewswire 12/9報告：Lyra Health、Spring Health、Headspace Health等16家主要業者推動市場快速增長",
+        "impact": "數位心理健康產業急需複合型人才，心理學×AI技能組合薪資競爭力大增"
+      }
+    ],
+    "sdlcAnalysis": [
+      {
+        "role": "Business Analyst",
+        "phase": "需求分析",
+        "survivalRating": 3,
+        "aiImpact": "medium",
+        "trend": "stable",
+        "transitionAdvice": "深化AI產品需求轉譯能力，學習提示工程以加速需求文件產出",
+        "hotSkills": [
+          "AI需求分析",
+          "用戶訪談",
+          "數據洞察"
+        ],
+        "salaryTrend": "持平",
+        "todayNews": "AI工具可自動化50-60%的文件與建模工作，但業務理解與利害關係人溝通仍需人力，BA需轉向AI系統需求設計"
+      },
+      {
+        "role": "Product Manager",
+        "phase": "產品規劃",
+        "survivalRating": 4,
+        "aiImpact": "low",
+        "trend": "up",
+        "transitionAdvice": "轉型為AI產品經理，掌握AI產品倫理、使用者影響評估等核心能力",
+        "hotSkills": [
+          "AI產品規劃",
+          "A/B測試",
+          "OKR設定"
+        ],
+        "salaryTrend": "上升15-25%",
+        "todayNews": "台灣中高階PM職缺年增39.8%，AI PM薪資溢價15-25%，但初階PM職缺年減26.5%"
+      },
+      {
+        "role": "UX Researcher",
+        "phase": "用戶研究",
+        "survivalRating": 4,
+        "aiImpact": "low",
+        "trend": "up",
+        "transitionAdvice": "結合AI工具加速研究分析，聚焦AI系統的人機互動設計與可信度研究",
+        "hotSkills": [
+          "AI互動研究",
+          "混合研究法",
+          "可用性評估"
+        ],
+        "salaryTrend": "上升10%",
+        "todayNews": "AI系統可信度與人機互動研究需求急增，UX研究師在AI產品中地位提升，各國監管要求AI可解釋性"
+      },
+      {
+        "role": "System Architect",
+        "phase": "系統設計",
+        "survivalRating": 5,
+        "aiImpact": "low",
+        "trend": "up",
+        "transitionAdvice": "深耕AI系統架構設計，掌握RAG、向量資料庫、LLMOps基礎設施規劃",
+        "hotSkills": [
+          "AI系統架構",
+          "向量資料庫",
+          "微服務設計"
+        ],
+        "salaryTrend": "上升20%",
+        "todayNews": "Agentic AI生產部署需求大增，IDC確認Agentic AI已成台灣企業2026年ICT主流趨勢"
+      },
+      {
+        "role": "UI/UX Designer",
+        "phase": "介面設計",
+        "survivalRating": 4,
+        "aiImpact": "medium",
+        "trend": "stable",
+        "transitionAdvice": "掌握AI輔助設計工具，專注AI介面的透明度設計與情感化設計",
+        "hotSkills": [
+          "AI介面設計",
+          "Figma AI",
+          "設計系統"
+        ],
+        "salaryTrend": "持平",
+        "todayNews": "AI設計工具快速普及，設計師需轉向更高層次策略性設計，AI安全合規對可解釋介面設計需求增加"
+      },
+      {
+        "role": "Frontend Engineer",
+        "phase": "前端開發",
+        "survivalRating": 3,
+        "aiImpact": "high",
+        "trend": "down",
+        "transitionAdvice": "轉向AI驅動前端開發，學習Web AI整合（WebLLM、TensorFlow.js）或全端AI應用",
+        "hotSkills": [
+          "React",
+          "Web AI整合",
+          "TypeScript"
+        ],
+        "salaryTrend": "下降5-10%（初階）",
+        "todayNews": "MIT/微軟研究：Copilot使初階前端招募季降40%，AI生成UI程式碼品質持續提升，資深工程師需求未受影響"
+      },
+      {
+        "role": "Backend Engineer",
+        "phase": "後端開發",
+        "survivalRating": 3,
+        "aiImpact": "high",
+        "trend": "stable",
+        "transitionAdvice": "深化AI API整合、向量資料庫操作與LLM服務部署能力",
+        "hotSkills": [
+          "Python",
+          "LLM API整合",
+          "向量DB"
+        ],
+        "salaryTrend": "持平（資深上升10%）",
+        "todayNews": "微軟自願離職6萬人同時持續招募AI/ML後端，AWS單一公司開放職缺達6790個，換血式重組明顯"
+      },
+      {
+        "role": "DevOps/SRE",
+        "phase": "部署維運",
+        "survivalRating": 5,
+        "aiImpact": "low",
+        "trend": "up",
+        "transitionAdvice": "升級為Platform Engineer，專注AI模型服務部署、監控與成本優化",
+        "hotSkills": [
+          "Kubernetes",
+          "MLOps",
+          "可觀測性"
+        ],
+        "salaryTrend": "上升15-25%",
+        "todayNews": "SRE薪資比DevOps高15-25%，特化Platform Engineer與AI基礎設施SRE最受追捧，台灣資安工程師職缺年增35%"
+      },
+      {
+        "role": "Security Engineer",
+        "phase": "資安防護",
+        "survivalRating": 5,
+        "aiImpact": "low",
+        "trend": "up",
+        "transitionAdvice": "轉型為AI資安專家，聚焦LLM安全、提示注入防禦與AI系統滲透測試",
+        "hotSkills": [
+          "AI資安",
+          "LLM安全",
+          "零信任架構"
+        ],
+        "salaryTrend": "上升20%",
+        "todayNews": "商傳媒12/14：AI失控警訊引爆各國監管收緊，強制審查與嚴密防衛成產業常態，AI資安治理工程師需求爆發"
+      },
+      {
+        "role": "QA Engineer",
+        "phase": "品質保證",
+        "survivalRating": 2,
+        "aiImpact": "high",
+        "trend": "down",
+        "transitionAdvice": "轉型為AI測試策略師，專注AI系統偏見測試、安全驗證與探索性測試",
+        "hotSkills": [
+          "AI測試策略",
+          "安全驗證",
+          "自動化框架"
+        ],
+        "salaryTrend": "下降10-15%（傳統QA）",
+        "todayNews": "WEF12/3報告：軟體測試人員職位預計2032年下降16%，AI自動化測試已滲透6.1%的QA職缺要求"
+      },
+      {
+        "role": "Technical Writer",
+        "phase": "文件撰寫",
+        "survivalRating": 2,
+        "aiImpact": "high",
+        "trend": "down",
+        "transitionAdvice": "轉向AI知識管理與提示工程文件設計，成為組織AI使用知識的策展人",
+        "hotSkills": [
+          "AI文件策略",
+          "知識管理",
+          "提示工程"
+        ],
+        "salaryTrend": "下降15-20%",
+        "todayNews": "WEF預測網頁開發者職缺下降22%，文件類職位受衝擊更大，AI寫作工具已能產出8成標準技術文件"
+      },
+      {
+        "role": "Scrum Master",
+        "phase": "敏捷流程",
+        "survivalRating": 3,
+        "aiImpact": "medium",
+        "trend": "stable",
+        "transitionAdvice": "轉型為AI敏捷教練，協助團隊將AI工具整合進敏捷開發流程與文化變革",
+        "hotSkills": [
+          "AI整合敏捷",
+          "變革管理",
+          "OKR"
+        ],
+        "salaryTrend": "持平",
+        "todayNews": "AI工具改變Sprint規劃方式，Scrum Master需轉向組織變革與AI採用輔導角色，純流程管理價值下降"
+      },
+      {
+        "role": "AI Engineer",
+        "phase": "AI系統開發",
+        "survivalRating": 5,
+        "aiImpact": "low",
+        "trend": "up",
+        "transitionAdvice": "持續深化LLMOps、多模態模型整合與AI系統評估框架建立能力",
+        "hotSkills": [
+          "LLMOps",
+          "RAG",
+          "Multi-Agent系統"
+        ],
+        "salaryTrend": "上升30%+",
+        "todayNews": "AI Engineer需求年增143%，全球供需比達3.2:1，台灣AI工程師職缺Q1-Q3成長66%，薪資TWD 150K-250K"
+      },
+      {
+        "role": "Prompt Engineer",
+        "phase": "AI提示設計",
+        "survivalRating": 3,
+        "aiImpact": "low",
+        "trend": "stable",
+        "transitionAdvice": "往AI系統評估與LLMOps發展，Prompt Engineering成為AI Engineer的核心子技能",
+        "hotSkills": [
+          "系統提示設計",
+          "LLM評估",
+          "Fine-tuning"
+        ],
+        "salaryTrend": "持平（融入AI Engineer職責）",
+        "todayNews": "Stanford AI Index：美國Prompt Engineering職缺從6152個增至22227個，但獨立職稱正轉為AI Engineer子技能"
+      }
+    ],
+    "mentalHealthJobs": [
+      {
+        "title": "Digital Mental Health Designer",
+        "description": "設計以心理健康為核心的AI互動產品，兼顧使用者情感安全與治療效果",
+        "requiredBackground": [
+          "UX設計",
+          "心理學",
+          "醫療倫理"
+        ],
+        "aiRole": "AI生成個人化介面元素、情緒追蹤與回饋機制設計",
+        "salaryRange": "TWD 65K-100K",
+        "growthOutlook": "high",
+        "todayNews": "AI行為治療市場2026年達18.5億美元，到2031年翻倍至30.8億，台灣HereHear參展Tokyo Expo 2026持續擴張"
+      },
+      {
+        "title": "AI Therapy System Trainer",
+        "description": "訓練與微調心理健康AI模型，確保AI回應符合臨床標準並避免造成傷害",
+        "requiredBackground": [
+          "臨床心理學",
+          "機器學習",
+          "資料標注"
+        ],
+        "aiRole": "RLHF人工回饋強化學習、心理健康回應品質評估與安全紅隊測試",
+        "salaryRange": "TWD 70K-120K",
+        "growthOutlook": "high",
+        "todayNews": "台灣諮詢心理師公會：AI為輔助工具不能取代危機介入，對AI訓練師的臨床標準要求提高，合規需求增加"
+      },
+      {
+        "title": "Mental Health Data Analyst",
+        "description": "分析心理健康服務數據，評估AI介入效果並優化數位治療方案",
+        "requiredBackground": [
+          "統計學",
+          "心理學",
+          "資料科學"
+        ],
+        "aiRole": "AI協助模式識別、療效預測模型與大規模族群心理健康監測",
+        "salaryRange": "TWD 65K-110K",
+        "growthOutlook": "high",
+        "todayNews": "心理健康監測市場2026-2034年複合成長率17.9%，Grand View Research估算2026年AI心理健康市場達21億美元"
+      },
+      {
+        "title": "Crisis Response AI Specialist",
+        "description": "設計與監督AI危機預警與介入系統，確保高風險情境的即時響應",
+        "requiredBackground": [
+          "危機介入",
+          "緊急醫療",
+          "AI系統設計"
+        ],
+        "aiRole": "AI即時風險評估、自殺防治預警模型與自動轉介機制",
+        "salaryRange": "TWD 80K-130K",
+        "growthOutlook": "medium",
+        "todayNews": "HereHear創辦人警告通用AI聊天機器人可能使脆弱用戶情況惡化，危機專門化AI需求急增"
+      },
+      {
+        "title": "Teletherapy Platform Manager",
+        "description": "管理遠距心理治療平台的技術運營與治療師-AI協作流程",
+        "requiredBackground": [
+          "平台管理",
+          "心理健康服務",
+          "產品開發"
+        ],
+        "aiRole": "AI媒合個案與治療師、自動排程、療程摘要生成",
+        "salaryRange": "TWD 70K-115K",
+        "growthOutlook": "high",
+        "todayNews": "數位心理治療市場2026年32億美元、2030年82億美元，遠距平台需要懂技術又懂臨床的複合型管理者"
+      },
+      {
+        "title": "Workplace Mental Health Consultant",
+        "description": "協助企業設計AI增強的員工心理健康方案，整合EAP與AI工具提升使用率",
+        "requiredBackground": [
+          "企業諮詢",
+          "心理健康",
+          "人力資源"
+        ],
+        "aiRole": "AI個人化健康建議、匿名情緒分析、EAP使用率優化",
+        "salaryRange": "TWD 75K-130K",
+        "growthOutlook": "medium",
+        "todayNews": "WTW調查：72%企業計畫2年內導入AI EAP，但現有EAP使用率僅5.5%，企業急需顧問解決信任與使用障礙"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "summary": {
       "hotIndustries": ["AI基礎設施", "數位心理健康", "DevSecOps資安", "AI Agent應用", "邊緣AI硬體"],
