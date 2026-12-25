@@ -130,6 +130,559 @@
 /* DATA_START */
 const REPORT_DATA = [
  {
+  "date": "2026-12-25",
+  "summary": {
+   "hotIndustries": [
+    "AI Agent 與應用落地",
+    "半導體與 AI 基礎設施（電力／散熱／HBM）",
+    "AI 治理與資安",
+    "數位心理健康／EAP"
+   ],
+   "decliningIndustries": [
+    "初階軟體開發與外包",
+    "重複性文書／手動測試服務"
+   ],
+   "aiHighImpactCount": 3
+  },
+  "hotJobs": [
+   {
+    "rank": 1,
+    "title": "AI Engineer／機器學習工程師",
+    "industry": "AI／軟體",
+    "salaryRange": "TWD 90K-180K",
+    "keySkills": [
+     "LLM 應用",
+     "RAG",
+     "Python",
+     "評測"
+    ],
+    "aiImpact": "low",
+    "trend": "up"
+   },
+   {
+    "rank": 2,
+    "title": "半導體製程／先進封裝工程師",
+    "industry": "半導體",
+    "salaryRange": "TWD 70K-150K",
+    "keySkills": [
+     "先進封裝",
+     "HBM",
+     "良率分析"
+    ],
+    "aiImpact": "low",
+    "trend": "up"
+   },
+   {
+    "rank": 3,
+    "title": "資安工程師／AI 治理專員",
+    "industry": "資安",
+    "salaryRange": "TWD 75K-150K",
+    "keySkills": [
+     "雲端資安",
+     "AI 風險管理",
+     "合規"
+    ],
+    "aiImpact": "medium",
+    "trend": "up"
+   },
+   {
+    "rank": 4,
+    "title": "DevOps／SRE（含可觀測性）",
+    "industry": "雲端／平台",
+    "salaryRange": "TWD 80K-150K",
+    "keySkills": [
+     "Kubernetes",
+     "Observability",
+     "IaC"
+    ],
+    "aiImpact": "medium",
+    "trend": "up"
+   },
+   {
+    "rank": 5,
+    "title": "資料中心電力／散熱工程師",
+    "industry": "AI 基礎設施",
+    "salaryRange": "TWD 65K-130K",
+    "keySkills": [
+     "HVDC",
+     "液冷",
+     "機電整合"
+    ],
+    "aiImpact": "low",
+    "trend": "up"
+   },
+   {
+    "rank": 6,
+    "title": "Product Manager（AI 產品）",
+    "industry": "軟體／平台",
+    "salaryRange": "TWD 80K-160K",
+    "keySkills": [
+     "產品策略",
+     "AI 評估",
+     "數據分析"
+    ],
+    "aiImpact": "medium",
+    "trend": "stable"
+   },
+   {
+    "rank": 7,
+    "title": "數位心理健康產品設計師",
+    "industry": "數位健康",
+    "salaryRange": "TWD 60K-110K",
+    "keySkills": [
+     "CBT 知識",
+     "UX",
+     "倫理與隱私"
+    ],
+    "aiImpact": "medium",
+    "trend": "up"
+   },
+   {
+    "rank": 8,
+    "title": "QA／測試自動化工程師",
+    "industry": "軟體",
+    "salaryRange": "TWD 55K-110K",
+    "keySkills": [
+     "測試自動化",
+     "AI 輔助測試",
+     "探索式測試"
+    ],
+    "aiImpact": "high",
+    "trend": "stable"
+   },
+   {
+    "rank": 9,
+    "title": "初階軟體工程師",
+    "industry": "軟體",
+    "salaryRange": "TWD 45K-70K",
+    "keySkills": [
+     "基礎程式",
+     "Git",
+     "AI 協作開發"
+    ],
+    "aiImpact": "high",
+    "trend": "down"
+   },
+   {
+    "rank": 10,
+    "title": "行政／資料登打人員",
+    "industry": "服務業",
+    "salaryRange": "TWD 30K-45K",
+    "keySkills": [
+     "文書處理",
+     "流程作業"
+    ],
+    "aiImpact": "high",
+    "trend": "down"
+   }
+  ],
+  "skillsAnalysis": [
+   {
+    "skill": "LLM／Agent 應用開發",
+    "demand": 95,
+    "category": "tech"
+   },
+   {
+    "skill": "AI 治理與資安",
+    "demand": 88,
+    "category": "domain"
+   },
+   {
+    "skill": "雲端與可觀測性",
+    "demand": 84,
+    "category": "tech"
+   },
+   {
+    "skill": "資料分析",
+    "demand": 82,
+    "category": "tech"
+   },
+   {
+    "skill": "先進封裝／半導體製程",
+    "demand": 80,
+    "category": "domain"
+   },
+   {
+    "skill": "問題定義與需求釐清",
+    "demand": 78,
+    "category": "soft"
+   },
+   {
+    "skill": "跨領域溝通",
+    "demand": 75,
+    "category": "soft"
+   },
+   {
+    "skill": "產品思維",
+    "demand": 72,
+    "category": "soft"
+   },
+   {
+    "skill": "心理健康／倫理素養",
+    "demand": 66,
+    "category": "domain"
+   },
+   {
+    "skill": "持續學習力",
+    "demand": 90,
+    "category": "soft"
+   }
+  ],
+  "aiHighRisk": [
+   {
+    "job": "初階軟體工程師",
+    "reason": "Indeed 資料顯示軟體工程師職缺整體疲弱，入門職缺受衝擊最大，企業優先招募 AI 工程人才",
+    "suggestion": "用 AI 工具做出完整作品集，往 AI 應用整合、測試與可觀測性等跨界能力發展"
+   },
+   {
+    "job": "手動測試／重複性 QA",
+    "reason": "EA 稱約 85% QA 任務已由 AI 執行，但仍增聘能設計測試策略的人",
+    "suggestion": "轉向測試策略、AI 輸出評測與品質治理"
+   },
+   {
+    "job": "行政／資料登打",
+    "reason": "ILO 估計全球 24% 工作直接暴露於生成式 AI，文書類最高",
+    "suggestion": "學習流程自動化與資料分析，轉往營運分析或專案協調"
+   }
+  ],
+  "aiOpportunity": [
+   {
+    "job": "AI Engineer／LLMOps",
+    "reason": "ML 工程師職缺較 2020 年初高 59%，評測、可觀測性與部署需求持續擴大"
+   },
+   {
+    "job": "AI 治理／資安專員",
+    "reason": "資安由建議變硬門檻，AI 風險管理與合規人才缺口大"
+   },
+   {
+    "job": "數位心理健康產品與研究",
+    "reason": "EAP 市場分化，AI 平台需要兼具臨床與產品能力者把關安全"
+   }
+  ],
+  "actionableAdvice": [
+   "每週用 AI 工具完成一個小專案並公開紀錄，作品集比證書更能證明能力",
+   "鎖定「AI 應用 × 產業知識」組合：半導體、資安、醫療、心理健康皆缺跨域人才",
+   "培養評測與驗證 AI 輸出的能力（測試、事實查核、風險判斷），這是人類把關的核心價值",
+   "新鮮人別只投軟體工程師：考慮 AI Engineer、SRE、資安、資料分析等 AI 需求強的角色",
+   "年末盤點技能：列出已被 AI 自動化的任務，並規劃 2027 年 Q1 的轉型學習路徑"
+  ],
+  "newsHighlights": [
+   {
+    "title": "全球科技裁員仍高，但「邊裁邊招」成常態",
+    "summary": "FT 分析指 2026 年美國科技業裁員近 14 萬人，同時 AI 投資加速；部分專家認為 AI 被當成裁員的方便理由",
+    "impact": "職缺結構轉向 AI 與基礎設施，傳統與入門職缺縮減"
+   },
+   {
+    "title": "AI 對就業呈雙軌效應",
+    "summary": "IMF 分析 7 億筆職缺顯示，高暴露職業需求相對下降近 10%；PwC 描述雙軌勞動市場；S&P 調查淨效應轉為略負",
+    "impact": "技能升級速度決定個人落在哪一軌"
+   },
+   {
+    "title": "台灣 AI 焦點轉向落地與基礎設施",
+    "summary": "台經院稱 2026 為 AI Agent 元年；MIC 預估半導體產值 7.1 兆；電力、散熱、HBM 成關鍵瓶頸",
+    "impact": "半導體、電力散熱與 AI 應用職缺同步成長"
+   },
+   {
+    "title": "AI 工作場域心理健康：機會與治理並重",
+    "summary": "EAP 分化為傳統專線與 AI 平台；WTW、TechRepublic 強調隱私、證據與人工轉介機制",
+    "impact": "需要臨床、資料與倫理的跨域人才"
+   }
+  ],
+  "sdlcAnalysis": [
+   {
+    "role": "Business Analyst",
+    "phase": "需求分析",
+    "survivalRating": 3,
+    "aiImpact": "high",
+    "trend": "stable",
+    "transitionAdvice": "強化領域知識與需求驗證，學會用 AI 產出原型與流程圖",
+    "hotSkills": [
+     "領域知識",
+     "Prompt",
+     "流程建模"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "職缺資料有限，但含 AI 技能的分析職缺持續增加"
+   },
+   {
+    "role": "Product Manager",
+    "phase": "產品規劃",
+    "survivalRating": 3,
+    "aiImpact": "medium",
+    "trend": "stable",
+    "transitionAdvice": "轉向 AI 產品策略與成效評估，掌握 AI 產品指標",
+    "hotSkills": [
+     "AI 產品策略",
+     "數據分析",
+     "利害關係人管理"
+    ],
+    "salaryTrend": "上升5%",
+    "todayNews": "LinkedIn 資料顯示 PM 職缺全球年增 12%，但 Mind the Product 指約五分之一產品人員待業"
+   },
+   {
+    "role": "UX Researcher",
+    "phase": "使用者研究",
+    "survivalRating": 3,
+    "aiImpact": "medium",
+    "trend": "stable",
+    "transitionAdvice": "專注質性洞察與 AI 產品信任度研究，用 AI 加速整理逐字稿",
+    "hotSkills": [
+     "質性研究",
+     "AI 可用性",
+     "研究整合"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "AI 產品的信任與安全研究需求升高"
+   },
+   {
+    "role": "System Architect",
+    "phase": "系統設計",
+    "survivalRating": 5,
+    "aiImpact": "low",
+    "trend": "up",
+    "transitionAdvice": "深化 AI 系統架構、成本與治理設計能力",
+    "hotSkills": [
+     "雲端架構",
+     "Agent 架構",
+     "成本治理"
+    ],
+    "salaryTrend": "上升10%",
+    "todayNews": "電力、HBM 與資料中心限制使架構取捨更重要"
+   },
+   {
+    "role": "UI/UX Designer",
+    "phase": "介面設計",
+    "survivalRating": 2,
+    "aiImpact": "high",
+    "trend": "down",
+    "transitionAdvice": "走向設計系統、互動策略與 AI 介面（對話／Agent）設計",
+    "hotSkills": [
+     "設計系統",
+     "對話式 UX",
+     "原型"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "AI 生成設計工具普及，純視覺製作需求下滑"
+   },
+   {
+    "role": "Frontend Engineer",
+    "phase": "前端開發",
+    "survivalRating": 2,
+    "aiImpact": "high",
+    "trend": "down",
+    "transitionAdvice": "加強 AI 介面整合、效能與無障礙，往全端與產品工程延伸",
+    "hotSkills": [
+     "TypeScript",
+     "AI UI 整合",
+     "效能優化"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "軟體工程師整體職缺疲弱，入門前端受衝擊最大"
+   },
+   {
+    "role": "Backend Engineer",
+    "phase": "後端開發",
+    "survivalRating": 3,
+    "aiImpact": "medium",
+    "trend": "stable",
+    "transitionAdvice": "強化分散式系統、資料管線與 LLM 服務整合",
+    "hotSkills": [
+     "分散式系統",
+     "API 設計",
+     "LLM 整合"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "優先招募 AI 工程人才，傳統後端職缺趨保守"
+   },
+   {
+    "role": "DevOps/SRE",
+    "phase": "部署維運",
+    "survivalRating": 4,
+    "aiImpact": "medium",
+    "trend": "up",
+    "transitionAdvice": "學習可觀測性與 AI 工作負載維運，例行腳本交給 AI",
+    "hotSkills": [
+     "Kubernetes",
+     "Observability",
+     "IaC"
+    ],
+    "salaryTrend": "上升3%",
+    "todayNews": "分析指 DevOps 角色分化：腳本技能降、可觀測性占 AI 工程職缺從 4.2% 升至 17.3%"
+   },
+   {
+    "role": "Security Engineer",
+    "phase": "資安",
+    "survivalRating": 5,
+    "aiImpact": "low",
+    "trend": "up",
+    "transitionAdvice": "結合雲端與 AI 安全（提示注入、模型供應鏈）",
+    "hotSkills": [
+     "雲端資安",
+     "AI 安全",
+     "威脅建模"
+    ],
+    "salaryTrend": "上升4%",
+    "todayNews": "KPMG：資安由建議變硬門檻；Robert Half 預估資安工程師薪資 +4.0%"
+   },
+   {
+    "role": "QA Engineer",
+    "phase": "測試",
+    "survivalRating": 2,
+    "aiImpact": "high",
+    "trend": "stable",
+    "transitionAdvice": "轉向測試策略、AI 輸出評測與品質治理",
+    "hotSkills": [
+     "測試自動化",
+     "AI 評測",
+     "風險分析"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "EA 稱 85% QA 任務由 AI 完成，卻仍增聘 QA；另有企業規劃 2027 年由生成式 AI 處理多數 QA"
+   },
+   {
+    "role": "Technical Writer",
+    "phase": "文件",
+    "survivalRating": 2,
+    "aiImpact": "high",
+    "trend": "down",
+    "transitionAdvice": "轉向知識架構、開發者體驗與 AI 文件治理",
+    "hotSkills": [
+     "資訊架構",
+     "Docs-as-code",
+     "AI 審稿"
+    ],
+    "salaryTrend": "下降5%",
+    "todayNews": "文件生成高度自動化，審核與知識管理價值上升"
+   },
+   {
+    "role": "Scrum Master",
+    "phase": "流程管理",
+    "survivalRating": 2,
+    "aiImpact": "medium",
+    "trend": "down",
+    "transitionAdvice": "轉型敏捷教練、交付與 AI 協作流程設計",
+    "hotSkills": [
+     "敏捷教練",
+     "流程度量",
+     "團隊協作"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "管理層扁平化趨勢壓縮純流程角色"
+   },
+   {
+    "role": "AI Engineer",
+    "phase": "AI 開發",
+    "survivalRating": 5,
+    "aiImpact": "low",
+    "trend": "up",
+    "transitionAdvice": "補強評測、RAG 與 Agent 可靠性",
+    "hotSkills": [
+     "LLM 應用",
+     "RAG",
+     "評測"
+    ],
+    "salaryTrend": "上升4.4%",
+    "todayNews": "Indeed：ML 工程師職缺較 2020 年初高 59%；Robert Half 預估 AI/ML 薪資 +4.4%"
+   },
+   {
+    "role": "Prompt Engineer",
+    "phase": "AI 開發",
+    "survivalRating": 3,
+    "aiImpact": "medium",
+    "trend": "stable",
+    "transitionAdvice": "升級為 AI 應用工程與評測設計，單純寫 Prompt 價值遞減",
+    "hotSkills": [
+     "Prompt 設計",
+     "評測",
+     "Agent 工作流"
+    ],
+    "salaryTrend": "持平",
+    "todayNews": "獨立 Prompt 職缺減少，併入 AI 工程與 LLMOps 角色"
+   }
+  ],
+  "mentalHealthJobs": [
+   {
+    "title": "Digital Mental Health Designer",
+    "description": "設計兼顧臨床有效性與安全的數位心理健康產品與介入流程",
+    "requiredBackground": [
+     "心理學",
+     "UX 設計",
+     "CBT 知識"
+    ],
+    "aiRole": "AI 輔助個人化內容與對話引導，人類把關臨床安全",
+    "salaryRange": "TWD 60K-110K",
+    "growthOutlook": "high",
+    "todayNews": "WTW 指 AI 帶來可及性，同時帶來隱私與偏誤風險"
+   },
+   {
+    "title": "AI Therapy System Trainer",
+    "description": "以專業標註與回饋訓練、評測心理支持 AI 的回應品質與安全",
+    "requiredBackground": [
+     "心理諮商師",
+     "臨床心理背景",
+     "資料標註"
+    ],
+    "aiRole": "提供專家回饋，調校 AI 回應風格與危機邊界",
+    "salaryRange": "TWD 65K-120K",
+    "growthOutlook": "high",
+    "todayNews": "台灣研究探討聊天機器人提示詞風格對同理傳達的影響"
+   },
+   {
+    "title": "Mental Health Data Analyst",
+    "description": "分析使用與成效資料，驗證數位介入的實證效果",
+    "requiredBackground": [
+     "統計",
+     "心理學",
+     "資料科學"
+    ],
+    "aiRole": "AI 輔助預測風險與整理趨勢",
+    "salaryRange": "TWD 60K-110K",
+    "growthOutlook": "medium",
+    "todayNews": "IRMI 指出職場 AI 心理工具的實證基礎仍有明顯缺口，需分析人才"
+   },
+   {
+    "title": "Crisis Response AI Specialist",
+    "description": "設計危機偵測、分級與人工轉介機制",
+    "requiredBackground": [
+     "危機介入",
+     "精神健康",
+     "AI",
+     "安全"
+    ],
+    "aiRole": "即時偵測高風險訊號並轉介真人",
+    "salaryRange": "TWD 70K-130K",
+    "growthOutlook": "high",
+    "todayNews": "專家警示長期依賴 AI 情緒支持的風險，人工升級機制成為標配"
+   },
+   {
+    "title": "Teletherapy Platform Manager",
+    "description": "營運遠距心理諮商平台，管理心理師網絡、品質與合規",
+    "requiredBackground": [
+     "醫療／平台營運",
+     "法規",
+     "客戶成功"
+    ],
+    "aiRole": "AI 排程、配對與紀錄摘要提升效率",
+    "salaryRange": "TWD 70K-130K",
+    "growthOutlook": "medium",
+    "todayNews": "金屬中心推出心理師管理系統，將個案數據趨勢圖化供會談參考"
+   },
+   {
+    "title": "Workplace Mental Health Consultant",
+    "description": "協助企業導入 EAP 與 AI 心理福祉方案並評估成效",
+    "requiredBackground": [
+     "組織心理學",
+     "人資",
+     "EAP"
+    ],
+    "aiRole": "AI 平台提供早期介入與規模化支持",
+    "salaryRange": "TWD 60K-120K",
+    "growthOutlook": "high",
+    "todayNews": "EAP 市場分化為傳統專線與 AI 平台；EAPA 調查約 40% 成員每週使用 AI"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "summary": {
    "hotIndustries": [
